@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "img1",
+      "description": "Elaborate Indian bridal henna on hands",
+      "imageUrl": "https://images.unsplash.com/photo-1686865841826-69abd0591bc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbmRpYW4lMjBoZW5uYXxlbnwwfHx8fDE3NTg4NzA2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian henna"
+    },
+    {
+      "id": "img2",
+      "description": "Simple and elegant Arabic henna vine on a hand",
+      "imageUrl": "https://images.unsplash.com/photo-1755234993813-054bc8c8a698?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmFiaWMlMjBoZW5uYXxlbnwwfHx8fDE3NTg4NzA2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arabic henna"
+    },
+    {
+      "id": "img3",
+      "description": "Dense and detailed Pakistani henna design",
+      "imageUrl": "https://images.unsplash.com/photo-1628834556809-fd4d8acad67c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGFraXN0YW5pJTIwaGVubmF8ZW58MHx8fHwxNzU4ODc4MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pakistani henna"
+    },
+    {
+      "id": "img4",
+      "description": "Fusion Indo-Arabic henna pattern",
+      "imageUrl": "https://images.unsplash.com/photo-1720944517997-dbba56f97ad6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdXNpb24lMjBoZW5uYXxlbnwwfHx8fDE3NTg4NzgwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fusion henna"
+    },
+    {
+      "id": "img5",
+      "description": "Geometric Moroccan henna on the palm",
+      "imageUrl": "https://images.unsplash.com/photo-1698227117887-1cdf7cfdc1f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3JvY2NhbiUyMGhlbm5hfGVufDB8fHx8MTc1ODg3MDYxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan henna"
+    },
+    {
+      "id": "img6",
+      "description": "Intricate peacock feather Indian henna detail",
+      "imageUrl": "https://images.unsplash.com/photo-1605490925320-30f2d9fbbfb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZWFjb2NrJTIwaGVubmF8ZW58MHx8fHwxNzU4ODc4MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "peacock henna"
+    },
+    {
+      "id": "img7",
+      "description": "Minimalist Arabic floral henna on fingers",
+      "imageUrl": "https://images.unsplash.com/photo-1758141248347-85f72b9c6e78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmbG9yYWwlMjBoZW5uYXxlbnwwfHx8fDE3NTg4NzgwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floral henna"
+    },
+    {
+      "id": "img8",
+      "description": "Full coverage Pakistani bridal henna",
+      "imageUrl": "https://images.unsplash.com/photo-1684814070823-97e0b9e99c69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxicmlkYWwlMjBoZW5uYXxlbnwwfHx8fDE3NTg4NzA2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bridal henna"
+    },
+    {
+      "id": "img9",
+      "description": "Bold Indo-Arabic design with shading",
+      "imageUrl": "https://images.unsplash.com/photo-1566878823675-bcfccb9c5dbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxib2xkJTIwaGVubmF8ZW58MHx8fHwxNzU4ODc4MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bold henna"
+    },
+    {
+      "id": "img10",
+      "description": "Symbolic Moroccan patterns with dots and lines",
+      "imageUrl": "https://images.unsplash.com/photo-1630833944961-381150468e4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzeW1ib2xpYyUyMGhlbm5hfGVufDB8fHx8MTc1ODg3ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "symbolic henna"
+    },
+    {
+      "id": "img11",
+      "description": "Mandala style Indian henna on the back of the hand",
+      "imageUrl": "https://images.unsplash.com/photo-1644555631505-8da2b07c8629?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW5kYWxhJTIwaGVubmF8ZW58MHx8fHwxNzU4ODc4MDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mandala henna"
+    },
+    {
+      "id": "img12",
+      "description": "Leafy Arabic trail from wrist to finger",
+      "imageUrl": "https://images.unsplash.com/photo-1654133536286-ccdd0e4633cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZWFmeSUyMGhlbm5hfGVufDB8fHx8MTc1ODg3ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leafy henna"
+    },
+    {
+      "id": "img13",
+      "description": "Delicate lace-like Pakistani henna pattern",
+      "imageUrl": "https://images.unsplash.com/photo-1713084873379-78e49e188c9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFjZSUyMGhlbm5hfGVufDB8fHx8MTc1ODg3ODAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lace henna"
+    },
+    {
+      "id": "img14",
+      "description": "Modern Indo-Arabic design with negative space",
+      "imageUrl": "https://images.unsplash.com/photo-1564809391512-91833191326b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBoZW5uYXxlbnwwfHx8fDE3NTg4NzgwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern henna"
+    },
+    {
+      "id": "img15",
+      "description": "Tribal-inspired Moroccan henna on feet",
+      "imageUrl": "https://images.unsplash.com/photo-1720944517997-dbba56f97ad6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0cmliYWwlMjBoZW5uYXxlbnwwfHx8fDE3NTg4NzgwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tribal henna"
+    }
+  ]
 }
